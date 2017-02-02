@@ -1,4 +1,4 @@
-A library for the ESP8266 to facilitate simpler, and efficient development of wireless applications.
+A library for the ESP8266 to facilitate simpler, and efficient development of wireless applications. MRPC has libraries for several languages and platforms including the ESP8266 (C++), Android (Java), and a general Python library to support communication between a wide variety of devices.
 
 # General Overview
 

@@ -2,7 +2,7 @@ A library for the ESP8266 to facilitate simpler, and efficient development of wi
 
 # General Overview
 
-The core idea behind MRPC, is remote procedure call. Any functionality we want to implement on the ESP, we will just write a function for and be able to call remotely as we wish. These functions are referred to as a **service** in MRPC. Services are flexible as the take in and return Json values.
+The core idea behind MRPC, is remote procedure call. Any functionality we want to implement on the ESP, we will just write a function for and be able to call remotely as we wish. These functions are referred to as a **service** in MRPC.
 
 ![](https://docs.google.com/drawings/d/16HAHWeJ8-HilS22Vmc00pYQiUevSUPRaiXSvHlPPUM8/pub?w=613&h=447)
 
